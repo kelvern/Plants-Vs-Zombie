@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Plants vs Zombies — Minimal</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="ui">
+    <div id="controls">
+      <button id="startBtn">Start</button>
+      <button id="pauseBtn">Pause</button>
+      <button id="resetBtn">Reset</button>
+      <div id="sunDisplay">Sun: <span id="sunCount">50</span></div>
+      <div id="shop">
+        <div class="plantCard selected" data-type="peashooter">
+          <div class="cardTitle">Pea Shooter</div>
+          <div class="cardCost">50 ☀️</div>
+        </div>
+      </div>
+    </div>
+    <div id="message"></div>
+  </div>
+
+  <canvas id="gameCanvas" width="900" height="500"></canvas>
+
+  <script src="script.js"></script>
+</body>
+</html>
